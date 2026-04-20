@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bhanu Pratap Singh | Biotechnology Portfolio</title>
+
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&family=Orbitron:wght@500&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/particles.js"></script>
+
+<meta name="description" content="Bhanu Pratap Singh - Biotechnology student specializing in genome analysis, DNA research, and bioinformatics.">
+</head>
+
+<body>
+
+<div id="particles-js"></div>
+
+<div class="dna">
+    <div class="strand"></div>
+    <div class="strand"></div>
+</div>
+
+<header>
+    <h2>Bhanu</h2>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#github">GitHub</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Bhanu Pratap Singh</h1>
+    <h2 id="typing"></h2>
+    <p class="tagline">I decode DNA faster than I decode texts 🧬</p>
+</section>
+
+<section id="about" class="section">
+    <h2>About</h2>
+    <p>Biotechnology student passionate about genome analysis and research innovation.</p>
+</section>
+
+<section id="skills" class="section">
+    <h2>Skills</h2>
+    <div class="grid">
+        <div class="card">Genome Analysis</div>
+        <div class="card">Gene Mapping</div>
+        <div class="card">DNA & RNA Research</div>
+        <div class="card">PCR Techniques</div>
+        <div class="card">Bioinformatics</div>
+        <div class="card">Time Management</div>
+    </div>
+</section>
+
+<section id="projects" class="section">
+    <h2>Research Work</h2>
+    <div class="grid">
+        <div class="card project">
+            <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b">
+            <h3>DNA Extraction Study</h3>
+        </div>
+        <div class="card project">
+            <img src="https://images.unsplash.com/photo-1532187863486-abf9dbad1b69">
+            <h3>Genome Mapping</h3>
+        </div>
+    </div>
+</section>
+
+<section id="github" class="section">
+    <h2>GitHub Projects</h2>
+    <div id="repos" class="grid"></div>
+</section>
+
+<div class="chatbot">
+    <button onclick="toggleChat()">💬</button>
+    <div id="chatbox">
+        <div id="messages"></div>
+        <input type="text" id="userInput" placeholder="Ask me..." onkeypress="handleKey(event)">
+    </div>
+</div>
+
+<footer>
+    <p>© 2026 Bhanu Pratap Singh</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
